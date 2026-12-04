@@ -29,6 +29,8 @@ dependencies:
   # https://pub.dev/packages/meta
   # https://pub.dev/packages/path
   #nativeapi: ^0.2.3
+  # https://pub.dev/packages/nativeapi_flutter
+  #nativeapi_flutter: ^0.6.3
 
   # https://pub.dev/packages/window_manager
   # 这个插件允许 Flutter 桌面应用调整窗口的大小和位置。
