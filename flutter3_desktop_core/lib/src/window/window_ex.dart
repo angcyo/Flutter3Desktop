@@ -1,5 +1,3 @@
-import 'dart:developer';
-
 import 'package:flutter/material.dart';
 import 'package:screen_retriever/screen_retriever.dart';
 import 'package:window_manager/window_manager.dart';
@@ -267,6 +265,9 @@ mixin WindowListenerMixin<T extends StatefulWidget>
       l.v("onWindowClose");
       return true;
     }());
+    if ($isShowLoading) {
+      return;
+    }
     if (!canCloseWindow()) {
       return;
     }
